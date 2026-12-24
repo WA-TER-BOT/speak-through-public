@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="英语学习工作台：六种句子训练、材料导入、跟读回听、收藏和错句复习。">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self'; style-src 'self'; img-src 'self' data:; media-src 'self' blob:; connect-src 'self' https://api.dictionaryapi.dev https://*.cloud.appwrite.io; object-src 'none'; base-uri 'self'; form-action 'none'"><link rel="stylesheet" href="shell.css?v=766d1cf068b9ec33"><script defer src="css-loader.js?v=3a17a641c4dd7751"></script>
+  <title>Speak through · 我的英语工作台</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23b6422b'/%3E%3Ctext x='7' y='24' font-size='27' fill='white'%3Es%3C/text%3E%3C/svg%3E">
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="manifest" href="manifest.webmanifest">
+  <meta name="theme-color" content="#b6422b">
+  <link rel="apple-touch-icon" href="icon-192.png">
+  <script src="account-config.js"></script>
+  <script src="boot.bundle.js?v=fbf084d6423b91e8"></script>
+  <link rel="preload" as="style" href="app.bundle.css?v=e10fe4a5faafc328" data-app-css><noscript><link rel="stylesheet" href="app.bundle.css?v=e10fe4a5faafc328"></noscript>
+  
+  
+  
+  
+  
+  
+  
+</head>
+<body>
+  <a class="skip-link" href="#content">跳到主要内容</a>
+  <aside class="sidebar" id="sidebar">
+    <a class="brand" href="#home"><span class="brand-symbol" aria-hidden="true">S<span>·</span></span><span class="brand-name">Speak through<small>我的英语练习册</small></span></a>
+    <nav aria-label="学习导航">
+      <span id="navIndicator" aria-hidden="true"></span>
+      <span class="nav-section">练习</span>
+      <a href="#home" data-view="home"><span aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m3 10 9-7 9 7v10H3Z"/><path d="M9 20v-7h6v7"/></svg></span> 首页</a>
+      <a href="#favorites" data-view="favorites"><span aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m12 3 2.8 5.8 6.4.9-4.6 4.5 1.1 6.4-5.7-3-5.7 3 1.1-6.4-4.6-4.5 6.4-.9Z"/></svg></span> 我的收藏</a>
+      <a href="#review" data-view="review"><span aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 7a9 9 0 1 1-1 9M3 3v5h5M12 7v5l3 2"/></svg></span> 复习本</a>
+      <span class="nav-section">资料库</span>
+      <a href="#courses" data-view="courses"><span aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg></span> 课程广场</a>
+      <a href="#textbooks" data-view="textbooks"><span aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5c-3-2-6-2-9-1v15c3-1 6-1 9 1 3-2 6-2 9-1V4c-3-1-6-1-9 1Zm0 0v15"/></svg></span> 教辅练习</a>
+      <a href="#import" data-view="import"><span aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M14 3H5v18h14V8Zm0 0v5h5M12 11v6m-3-3h6"/></svg></span> 我的材料</a>
+
+      <span class="nav-section">偏好</span>
+      <a href="#settings" data-view="settings"><span aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 17h16"/><circle cx="9" cy="7" r="3"/><circle cx="15" cy="17" r="3"/></svg></span> 设置</a>
+    </nav>
+    <div class="sidebar-bottom"><a class="account-nav-link" href="#account" id="accountNav">登录 / 注册</a><button id="themeToggle">☾ 深色模式</button></div>
+  </aside>
+  <div class="app-shell"><header class="app-header"><button id="menuToggle" aria-label="展开或收起导航" aria-expanded="true" aria-controls="sidebar"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M9 4v16"/></svg></button><span id="pageTitle">首页</span><a href="#settings" id="localIdentity" class="local-identity-link" aria-label="个人显示与设置"></a><button id="commandToggle" class="command-trigger" aria-label="搜索课程与章节" aria-haspopup="dialog" aria-controls="commandDialog"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg><span>快速查找</span><kbd>Ctrl K</kbd></button></header>
+    <main id="content" tabindex="-1" aria-busy="true"><div class="startup-status" id="startupStatus" role="status"><span class="startup-book" aria-hidden="true"><i></i><i></i><i></i></span><p id="startupMessage">正在打开练习册…</p><button id="startupRetry" hidden>重新加载</button></div></main>
+  </div>
+  <dialog id="modeDialog" aria-labelledby="modeTitle"><div class="dialog-top"><h2 id="modeTitle">选择练习模式</h2><button data-close aria-label="关闭模式选择">×</button></div><label class="check-line"><input id="restartChapter" type="checkbox"> 从章节第一句重新开始</label><div id="modeOptions" class="mode-grid"></div></dialog>
+  <dialog id="wordDialog" aria-labelledby="wordTitle"><div class="dialog-top"><h2 id="wordTitle">单词</h2><button data-close aria-label="关闭单词">×</button></div><div id="wordContent"></div></dialog>
+  <dialog id="speechDialog" class="pronunciation-dialog" aria-labelledby="speechTitle" tabindex="-1"></dialog>
+  <dialog id="commandDialog" class="command-dialog" aria-labelledby="commandTitle">
+    <h2 id="commandTitle" class="sr-only">搜索课程与章节</h2>
+    <div class="command-search-row"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg><input id="commandSearch" type="search" autocomplete="off" placeholder="搜索课程、章节或我的材料" aria-label="搜索课程与章节" role="combobox" aria-controls="commandResults" aria-expanded="true" aria-autocomplete="list"><button id="commandClose" aria-label="关闭搜索"><kbd>Esc</kbd></button></div>
+    <div id="commandStatus" class="command-status" role="status"></div><div id="commandResults" role="listbox" aria-label="搜索结果"></div>
+    <div class="command-footer"><span><kbd>↑</kbd><kbd>↓</kbd> 选择</span><span><kbd>Enter</kbd> 打开</span></div>
+  </dialog>
+  <div id="toast" class="toast" role="status" hidden></div>
+  <script defer src="catalog.bundle.js?v=e5ab8dc7a28c40ec"></script><script defer src="app.bundle.js?v=f17058ae3a153cdc"></script>
+  <noscript>请允许 JavaScript，以使用句子练习和学习记录。</noscript>
+</body></html>

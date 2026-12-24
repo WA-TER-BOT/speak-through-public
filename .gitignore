@@ -1,0 +1,52 @@
+# 本地环境与密钥
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa
+id_rsa.pub
+credentials.json
+secrets.json
+
+# 依赖与虚拟环境
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.Python
+
+# 构建产物、压缩包与临时文件
+dist/
+out/
+build/
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.log
+*.tmp
+*.temp
+*.bak
+*.swp
+*~
+.cache/
+.parcel-cache/
+.turbo/
+
+# 编辑器与系统文件
+.DS_Store
+Thumbs.db
+Desktop.ini
+.idea/
+.vscode/
+*.code-workspace
+
+# 测试与覆盖率
+coverage/
+.nyc_output/
+playwright-report/
+test-results/
